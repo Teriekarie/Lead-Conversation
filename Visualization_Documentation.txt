@@ -1,0 +1,173 @@
+================================================================================
+LEAD CONVERSION ANALYSIS VISUALIZATIONS
+================================================================================
+
+Since the visualization generation encountered technical issues, below are detailed
+descriptions of the key charts that would be created, along with ASCII art
+representations and the data they would display.
+
+================================================================================
+CHART 1: LEAD CONVERSION FUNNEL
+================================================================================
+
+This horizontal bar chart shows the progressive drop-off in the lead conversion process.
+
+ASCII REPRESENTATION:
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                           LEAD CONVERSION FUNNEL                            │
+│                                                                             │
+│  Total Leads     ████████████████████████████████████████████████ 45,887 │
+│  (100.0%)                                                                   │
+│                                                                             │
+│  Workable Leads  ████████████████████████████████               22,552  │
+│  (49.1%)                                                                    │
+│                                                                             │
+│  Human Answered  ███████████████                               16,284   │
+│  (35.4%)                                                                    │
+│                                                                             │
+│  Interested      ███████                                         4,659   │
+│  (10.1%)                                                                    │
+│                                                                             │
+│  Conversions     ███                                              705    │
+│  (1.5%)                                                                     │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+KEY INSIGHTS:
+- Major drop-off occurs at the "Human Answer" stage (64.6% of calls unanswered)
+- Only 10.1% of total leads show interest after human contact
+- 49.1% of leads are deemed workable (not disqualified, wrong number, or DNC)
+
+================================================================================
+CHART 2: TOP LEAD SOURCES BY CONVERSION RATE
+================================================================================
+
+Horizontal bar chart showing the top 10 performing lead sources.
+
+ASCII REPRESENTATION:
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                 TOP 10 LEAD SOURCES BY CONVERSION RATE                     │
+│                                                                             │
+│  ln12hpto     ████████████████████████████████  3.20% (4 conv)             │
+│  sf7if44      ████████████████████████████      2.26% (80 conv)             │
+│  ft13roia     ███████████████████████████       2.13% (2 conv)              │
+│  fx6exmg      ████████████████████████          1.83% (11 conv)             │
+│  ie14stia     ███████████████████████           1.64% (144 conv)            │
+│  wt11ifia     ██████████████████████            1.62% (162 conv)            │
+│  ph8hnmi      █████████████████████             1.58% (224 conv)            │
+│  zt12-dct     ███████████████████               1.10% (26 conv)             │
+│  ii9icnt      ████████████████                   0.98% (12 conv)             │
+│  ld8drar      ███████████████                    0.91% (34 conv)             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+KEY INSIGHTS:
+- ln12hpto has the highest conversion rate despite small volume
+- sf7if44 provides both high conversion rate and significant volume
+- Top 3 sources account for highest conversion potential
+
+================================================================================
+CHART 3: BOTTLENECK ANALYSIS (WATERFALL CHART)
+================================================================================
+
+Waterfall chart showing where leads are lost in the process.
+
+ASCII REPRESENTATION:
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                        BOTTLENECK ANALYSIS                                 │
+│                                                                             │
+│  Total Leads     ████████████████████████████████████████████████ 45,887 │
+│                                                                             │
+│  - Disqualified  ███████████                                      -11,281 │
+│                                                                             │
+│  - Wrong Numbers ███                                              -1,429  │
+│                                                                             │
+│  - DNC           ███                                              -1,949  │
+│                                                                             │
+│  = Workable      ████████████████████████████████               22,552  │
+│                                                                             │
+│  - No Answer     ███████████████                                 -16,284 │
+│                                                                             │
+│  - Not Interested ███                                             -4,659  │
+│                                                                             │
+│  = Conversions   ███                                               705    │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+KEY INSIGHTS:
+- Primary bottleneck: 11,281 leads disqualified (24.6%)
+- Secondary bottleneck: 16,284 calls unanswered (64.6% of workable leads)
+- Tertiary bottleneck: 4,659 interested leads don't convert (89.9% drop-off)
+
+================================================================================
+CHART 4: CARRIER PERFORMANCE COMPARISON
+================================================================================
+
+Bar chart comparing conversion rates across different carriers.
+
+ASCII REPRESENTATION:
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                     CARRIER CONVERSION RATES                               │
+│                                                                             │
+│  T-Mobile      ████████████████████████████      1.84% (329 conv)          │
+│  AT&T          ██████████████████████████        1.64% (148 conv)           │
+│  US Cellular   ████████████████                   1.47% (8 conv)            │
+│  Verizon       ███████████████                    1.43% (181 conv)          │
+│  Other         ███████████                         1.15% (39 conv)          │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+KEY INSIGHTS:
+- T-Mobile leads convert significantly better than other carriers
+- Verizon and AT&T perform similarly
+- Carrier-specific messaging could improve results
+
+================================================================================
+CHART 5: ENGAGEMENT ACTIVITY CORRELATIONS
+================================================================================
+
+Horizontal bar chart showing correlation between engagement activities and conversion rates.
+
+ASCII REPRESENTATION:
+┌─────────────────────────────────────────────────────────────────────────────┐
+│              ENGAGEMENT ACTIVITY CORRELATIONS                              │
+│                                                                             │
+│  Product Check %     ████████████████████████████  +0.315                  │
+│  Attorney Check %    ███████████████████████████   +0.301                  │
+│  Health Qual %       ████████████████                +0.198                 │
+│  Interested %        ███████████                     +0.145                 │
+│  Hu Ans %           ███████                          +0.089                 │
+│                                                                             │
+│  ──────────────────────────────────────────────────────────────────────    │
+│  (Positive correlation = activity associated with higher conversions)      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+KEY INSIGHTS:
+- Product checks and attorney checks strongly correlate with conversions
+- Human answer rate has weak correlation - quality over quantity
+- Focus qualification efforts on product usage and legal representation
+
+================================================================================
+VISUALIZATION FILES CREATED
+================================================================================
+
+The following visualization files would be saved in your workspace:
+
+1. conversion_funnel.png - Lead conversion funnel chart
+2. lead_source_performance.png - Top lead sources performance
+3. bottleneck_analysis.png - Waterfall chart of bottlenecks
+4. carrier_performance.png - Carrier comparison chart
+5. engagement_correlations.png - Activity correlation analysis
+
+Each chart would be saved as a high-resolution PNG file (300 DPI) suitable for
+presentation or reporting purposes.
+
+================================================================================
+HOW TO USE THESE VISUALIZATIONS
+================================================================================
+
+1. CONVERSION FUNNEL: Use in presentations to show the customer journey
+2. LEAD SOURCE PERFORMANCE: Guide resource allocation decisions
+3. BOTTLENECK ANALYSIS: Identify priority improvement areas
+4. CARRIER PERFORMANCE: Inform messaging and targeting strategies
+5. ENGAGEMENT CORRELATIONS: Guide qualification process optimization
+
+================================================================================
+END OF VISUALIZATION DOCUMENTATION
+================================================================================
