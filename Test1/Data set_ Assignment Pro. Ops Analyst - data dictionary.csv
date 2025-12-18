@@ -1,0 +1,34 @@
+Column,Description
+Date Param,Time of the event (grouped by year in this dataset)
+Lead Posted #,Total Number of Leads posted
+Gender,"Lead's Gender: M: Male, F:Female, U: Unidentified (Lead didn't fill the question)"
+Carrier,Name of the phone carrier lead is using
+Lead Source,Source from which the lead was generated
+Avg Dials per Lead,No. of call attempts made to a lead
+Median Dials per Lead,Median of No. of call attempts made to a lead
+Median Dials for Workable Leads,"Median of No. of call attempts made to a workable lead (workable lead means a lead to whom we can still place call, hasn't reached a closed status yet)"
+20-tile Dials for Workable Leads,20th Percentile dials for workable leads
+80-tile Dials for Workable Leads,80th Percentile dials for workable leads
+Approved Conv Total,Total Number of conversions 
+Approved Conv in 3 days,Total Number of conversions in the first 3 days
+Approved Conv in 7 days,Total Number of conversions in the first 7 days
+Approved Conv %,Conversion % 
+Approved Conv % in 3 days,Conversion % in the first 3 days
+Approved Conv % in 7 days,Conversion % in the first 7 days
+Agt Hrs spent/Approved Conv,Avg time spent by agents to get 1 approved conversion
+DQ #,Total Number of disqualified leads (didn't meet the criteria)
+Hu Ans %,% of leads where there was atleast one human answer during the calls placed
+Interested %,% of leads who were human answered and was interested to continue with qualification
+Product Check %,% of leads to whom Product usage was checked (if the lead had used /exposed to the product which caused them issues)
+Attorney Check %,% of leads to whom Attorney check was done (if the lead is already working with another attorney to represent them)
+Health Check %,% of leads to whom Health check question was asked (if the lead was diagnosed with health conditions after using the product)
+WNO %,% of Wrong Numbers
+DNC %,% of leads who requested for 'Do-not-call'
+HUP #,Total number of leads whose final disposition is. a hangup.
+HUP%,% of leads whose final disposition is. a hangup.
+Workable #,"Total number of workbable leads, we can engage these leads further"
+Workable %,% of workbable leads
+WNO #,Total number of wrong numbers
+DNC  #,Total number of DNCs
+Stop Action #,"No. of leads to whom the communication was stopped because of either DQ,DNC,WNO, or any other terminal status"
+Stop Action %,"% of leads to whom the communication was stopped because of either DQ,DNC,WNO, or any other terminal status"
